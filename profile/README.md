@@ -19,7 +19,7 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
       <td>Styled interactive reports for R Markdown based analyses</td>
     </tr>
     <tr>
-      <td rowspan="5"><a href="https://baia-ipc.github.io/baia-scRNA-seq/">BAIA scRNA-seq libraries</a></td>
+      <td rowspan="5"><a href="https://baia-ipc.github.io/baia-scRNA-seq/">BAIA Single Cell analysis ToolKit (BAIA-SCTK)</a></td>
       <td><a href="https://github.com/baia-ipc/baia-seurat-helpers/">BAIA Seurat Helpers</a></td>
       <td>Helper functions for QC and filtering in Seurat</td>
     </tr>
