@@ -52,6 +52,7 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
 | Vattana Ouk           | Intern Student                       | https://github.com/vatana-ou3  |
 | Panha Lim             | Intern Student                       | https://github.com/NhaNhaa     |
 | Tom Perrin            | Intern Student                       | https://github.com/tom-perrin  |
+| Dario Fossi           | Intern Student                       | https://github.com/fosop       |
 
 # Alumni
 
