@@ -65,5 +65,5 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
 
 # Links
 
-Institutional web page @ IPC: https://www.pasteur-kh.org/baia/
+Institutional web page @ IPC: https://www.pasteur-kh.org/baia/ <br/>
 Institut Pasteur du Cambodge: https://www.pasteur-kh.org/
