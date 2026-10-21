@@ -39,6 +39,11 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
       <td><a href="https://github.com/baia-ipc/baia-pseudobulk-deseq/">BAIA Pseudobulk Deseq</a></td>
       <td>Wrapper library for running pseudobulk Deseq in Seurat</td>
     </tr>
+    <tr>
+      <td>Libraries</td>
+      <td><a href="https://github.com/baia-ipc/libcbaia">Lib C BAIA</a></td>
+      <td>Generic C modules for BAIA command line tools</td>
+    </tr>
   </tbody>
 </table>
 
