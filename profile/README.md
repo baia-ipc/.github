@@ -54,7 +54,7 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
 | Dr. Giorgio Gonnella  | _Unit Head_                          | https://github.com/ggonnella   |
 | Sivyi Chhay           | Bioinformatics Research Engineer     | https://github.com/Sivyi099    |
 | Sokuntepy Chriv       | Artificial Intelligence Engineer     | https://github.com/Sokuntepy   |
-| Tom Perrin            | Intern Student                       | https://github.com/tom-perrin  |
+| Cheata Hou            | Bioinformatics Research Engineer     | https://github.com/houcheata168-spec  |
 
 # Alumni
 
@@ -67,6 +67,7 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
 | Vattana Ouk           | Intern Student                       | https://github.com/vatana-ou3  |
 | Panha Lim             | Intern Student                       | https://github.com/NhaNhaa     |
 | Dario Fossi           | Intern Student                       | https://github.com/fosop       |
+| Tom Perrin            | Intern Student                       | https://github.com/tom-perrin  |
 
 # Links
 
