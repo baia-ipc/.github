@@ -14,6 +14,11 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
   </thead>
   <tbody>
     <tr>
+      <td>Software tools</td>
+      <td><a href="https://github.com/baia-ipc/flucut">flucut</a></td>
+      <td>QC and preprocessing for Influenza amplicon sequencing</td>
+    </tr>
+    <tr>
       <td>Analysis dashboards</td>
       <td><a href="https://github.com/baia-ipc/rmdreportdeck">RMD Report Deck</a></td>
       <td>Styled interactive reports for R Markdown based analyses</td>
