@@ -62,16 +62,16 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
 
 # Alumni
 
-| Name                  | Function                             | Github account                 |
-| --------------------- | ------------------------------------ | ------------------------------ |
-| Cheaminh Chiep        | Intern Student                       | https://github.com/Chea-ming   |
-| Jannes Mittelbach     | Intern Student / Visiting scientist  | https://github.com/JMittelbach |
-| Kimsoun Kao           | Data Science Intern                  | https://github.com/KaoKimsoun  |
-| Sopheap Oeng          | Bioinformatics Systems Engineer      | https://github.com/Sopheap15   |
-| Vattana Ouk           | Intern Student                       | https://github.com/vatana-ou3  |
-| Panha Lim             | Intern Student                       | https://github.com/NhaNhaa     |
-| Dario Fossi           | Intern Student                       | https://github.com/fosop       |
-| Tom Perrin            | Intern Student                       | https://github.com/tom-perrin  |
+| Years                 | Name                  | Function                             | Github account                 |
+| --------------------- | ----------------------| ------------------------------------ | ------------------------------ |
+| Jun-Nov 2026          | Tom Perrin            | Intern Student                       | https://github.com/tom-perrin  |
+| Jun-Sep 2026          | Dario Fossi           | Intern Student                       | https://github.com/fosop       |
+| May-Sep 2026          | Panha Lim             | Intern Student                       | https://github.com/NhaNhaa     |
+| May-Aug 2026          | Vattana Ouk           | Intern Student                       | https://github.com/vatana-ou3  |
+| Jan-Apr 2026          | Cheaminh Chiep        | Intern Student                       | https://github.com/Chea-ming   |
+| Jan-Apr 2026          | Jannes Mittelbach     | Intern Student / Visiting scientist  | https://github.com/JMittelbach |
+| Dec 2024-Feb 2026     | Sopheap Oeng          | Bioinformatics Systems Engineer      | https://github.com/Sopheap15   |
+| May-Sep 2025          | Kimsoun Kao           | Data Science Intern                  | https://github.com/KaoKimsoun  |
 
 # Links
 
