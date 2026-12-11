@@ -19,11 +19,6 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
       <td>QC and preprocessing for Influenza amplicon sequencing</td>
     </tr>
     <tr>
-      <td>Analysis dashboards</td>
-      <td><a href="https://github.com/baia-ipc/rmdreportdeck">RMD Report Deck</a></td>
-      <td>Styled interactive reports for R Markdown based analyses</td>
-    </tr>
-    <tr>
       <td rowspan="5"><a href="https://baia-ipc.github.io/baia-scRNA-seq/">BAIA Single Cell analysis ToolKit (BAIA-SCTK)</a></td>
       <td><a href="https://github.com/baia-ipc/baia-seurat-helpers/">BAIA Seurat Helpers</a></td>
       <td>Helper functions for QC and filtering in Seurat</td>
@@ -45,9 +40,13 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
       <td>Wrapper library for running pseudobulk Deseq in Seurat</td>
     </tr>
     <tr>
-      <td>Libraries</td>
+      <td rowspan="2">Libraries</td>
       <td><a href="https://github.com/baia-ipc/libcbaia">Lib C BAIA</a></td>
       <td>Generic C modules for BAIA command line tools</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/baia-ipc/rmdreportdeck">RMD Report Deck</a></td>
+      <td>Styled interactive reports for R Markdown based analyses</td>
     </tr>
   </tbody>
 </table>
