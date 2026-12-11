@@ -54,7 +54,7 @@ the beautiful capital of the [Kingdom of Wonder](https://en.wikipedia.org/wiki/C
 | Dr. Giorgio Gonnella  | _Unit Head_                          | https://github.com/ggonnella   |
 | Sivyi Chhay           | Bioinformatics Research Engineer     | https://github.com/Sivyi099    |
 | Sokuntepy Chriv       | Artificial Intelligence Engineer     | https://github.com/Sokuntepy   |
-| Cheata Hou            | Bioinformatics Research Engineer     | https://github.com/houcheata168-spec  |
+| Cheata Hou            | Bioinformatics Research Engineer     | https://github.com/houcheata  |
 
 # Alumni
 
