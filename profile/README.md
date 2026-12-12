@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/baia-logo.png" alt="BAIA@IPC" width="200">
+<img src="baia-logo.png" alt="BAIA@IPC" width="200">
 
 # Bioinformatics and Artificial Intelligence Applications
 
@@ -23,7 +23,7 @@ Our work runs along three lines: **AI for infectious disease research**,
 will do this work here and enabling the future generations of local scientists.
 
 <div align="center">
-<img src="assets/team.jpg" alt="The BAIA unit at Institut Pasteur du Cambodge" width="620">
+<img src="team.jpg" alt="The BAIA unit at Institut Pasteur du Cambodge" width="620">
 <br/>
 <sub><i>The BAIA unit at Institut Pasteur du Cambodge</i></sub>
 </div>
@@ -52,7 +52,7 @@ will do this work here and enabling the future generations of local scientists.
 Many more projects are in preparation!
 
 <div align="center">
-<img src="assets/umap.png" alt="Single-cell embedding" width="440">
+<img src="umap.png" alt="Single-cell embedding" width="440">
 <br/>
 <sub><i>Single-cell analysis is the backbone of much of our work</i></sub>
 </div>
@@ -97,7 +97,7 @@ and bioinformatics to scientific and technical staff at IPC, contribute practica
 Master of Infectious Diseases, and host research interns throughout the year.
 
 <div align="center">
-<img src="assets/training.jpg" alt="Bioinformatics training at IPC" width="560">
+<img src="training.jpg" alt="Bioinformatics training at IPC" width="560">
 <br/>
 <sub><i>Command-line and bioinformatics training for IPC staff</i></sub>
 </div>
@@ -155,7 +155,7 @@ on the relevant repository.
 
 <div align="center">
 <br/>
-<img src="assets/ipc-logo.png" alt="Institut Pasteur du Cambodge" width="150">
+<img src="ipc-logo.png" alt="Institut Pasteur du Cambodge" width="150">
 <br/>
 <sub>Institut Pasteur du Cambodge · 5 Preah Monivong Blvd, Phnom Penh 120210, Cambodia</sub>
 </div>
